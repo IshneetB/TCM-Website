@@ -13,8 +13,8 @@ export const hero = {
     {
       title: 'Vision got larger',
       text: 'Helping deliver projects that enable future generations to thrive',
-      image: '/images/vision.webp',
-      alt: 'Freshly striped accessible parking spaces in front of a store',
+      image: '/images/concrete-pour.webp',
+      alt: 'TCM crew guiding concrete from a mixer truck chute around new bollards',
     },
     {
       title: 'Building a better community together',
